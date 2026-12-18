@@ -1,0 +1,6 @@
+{
+  "appId": "com.kingfisher.duck",
+  "appName": "Kingfisher Duck",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
