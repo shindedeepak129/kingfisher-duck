@@ -1,0 +1,11 @@
+{
+  "appId": "com.deepakshinde.kingfisherduck",
+  "appName": "Kingfisher-Duck",
+  "webDir": "www",
+  "backgroundColor": "#0b1026",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "preferredContentMode": "mobile"
+  }
+}
